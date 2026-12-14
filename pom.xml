@@ -1,12 +1,11 @@
-
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
 
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.example</groupId>
-    <artifactId>maven-github</artifactId>
+    <groupId>com.calculator</groupId>
+    <artifactId>Devopscie2</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>
@@ -14,8 +13,8 @@
         <maven.compiler.target>17</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <sonar.projectKey>maven-sonar-jenkins</sonar.projectKey>
-        <sonar.projectName>maven-sonar-jenkins</sonar.projectName>
+        <sonar.projectKey>Devopscie2</sonar.projectKey>
+        <sonar.projectName>Devopscie2</sonar.projectName>
         <sonar.host.url>http://localhost:9000</sonar.host.url>
     </properties>
 
@@ -37,7 +36,7 @@
                 <configuration>
                     <archive>
                         <manifest>
-                            <mainClass>com.example.maven_github.GradeCalculator</mainClass>
+                            <mainClass>com.calculator.Calculator</mainClass>
                         </manifest>
                     </archive>
                 </configuration>
