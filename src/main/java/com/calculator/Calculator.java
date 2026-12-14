@@ -21,6 +21,15 @@ public class Calculator {
         return a / b;
     }
 
+    public int buggyMethod(String input) {
+        String unused = "dead code";
+        if (input == null) {
+            return input.length();
+        } else {
+            return input.length();
+        }
+    }
+
     public static void main(String[] args) {
         Calculator calc = new Calculator();
         System.out.println("Add (10 + 5): " + calc.add(10, 5));
